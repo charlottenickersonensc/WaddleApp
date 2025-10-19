@@ -1,0 +1,21 @@
+# Node dependencies
+node_modules/
+counter-bird/node_modules/
+
+# Expo and Metro caches
+counter-bird/.expo/
+counter-bird/.expo-shared/
+.npm/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+expo-debug.log
+
+# macOS metadata
+.DS_Store
+
+# Build artifacts
+counter-bird/dist/
+counter-bird/build/
